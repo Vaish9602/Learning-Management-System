@@ -1,0 +1,23 @@
+info:
+  name: getCoursesById
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: http://localhost:3000/api/courses/69f0682b9b5b2696a58a0b81
+  body:
+    type: json
+    data: |-
+      {
+        "title": "React for Beginners",
+        "description": "Learn React basics, hooks, and build projects.",
+        "thumbnail": "http://localhost:5173/images/react.png"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

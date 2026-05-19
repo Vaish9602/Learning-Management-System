@@ -1,0 +1,24 @@
+info:
+  name: new-lecture
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:3000/api/lectures/course/69f0682b9b5b2696a58a0b81
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Introduction to JS2",
+        "description": "Learn the basics of JS including components and JSX.",
+        "videoUrl": "https://example.com/videos/react-intro.mp4",
+        "duration": 10
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

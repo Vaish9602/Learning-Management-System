@@ -1,0 +1,25 @@
+info:
+  name: upload thumbnail
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: http://localhost:3000/api/courses/thumbnail
+  headers:
+    - name: Content-Type
+      value: multipart/form-data
+  body:
+    type: multipart-form
+    data:
+      - name: thumbnail
+        type: file
+        value:
+          - C:\Users\dell\Downloads\pexels-neslihan-ercan-58134101-8393122.jpg
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

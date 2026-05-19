@@ -1,0 +1,22 @@
+info:
+  name: enroll-student-in-course
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: http://localhost:3000/api/enrollments/course/69f0682b9b5b2696a58a0b81
+  body:
+    type: json
+    data: |-
+      {
+        "email": "newuser@test.com",
+        "password": "test123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
